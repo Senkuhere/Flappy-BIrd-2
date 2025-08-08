@@ -189,7 +189,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 1.134371579716097,
+        "zoomFactor": 0.47893418845352564,
         "windowMask": false
       },
       "objectsGroups": [],
@@ -205,8 +205,8 @@
           "name": "Character",
           "persistentUuid": "79687b0c-7051-43ed-8e9f-9206f56daeb6",
           "width": 176,
-          "x": 176,
-          "y": 784,
+          "x": 32,
+          "y": 750,
           "zOrder": 1,
           "numberProperties": [],
           "stringProperties": [],
@@ -221,9 +221,9 @@
           "layer": "",
           "name": "Background",
           "persistentUuid": "a17ae9fc-92a7-4401-8752-942c9df112f1",
-          "width": 720,
-          "x": 0,
-          "y": 0,
+          "width": 1693,
+          "x": -1,
+          "y": -1,
           "zOrder": 0,
           "numberProperties": [],
           "stringProperties": [
@@ -246,6 +246,8 @@
           "effects": [],
           "behaviors": [
             {
+              "name": "PlatformerObject",
+              "type": "PlatformBehavior::PlatformerObjectBehavior",
               "acceleration": 1500,
               "canGoDownFromJumpthru": true,
               "canGrabPlatforms": false,
@@ -258,9 +260,7 @@
               "ladderClimbingSpeed": 150,
               "maxFallingSpeed": 700,
               "maxSpeed": 250,
-              "name": "PlatformerObject",
               "slopeMaxAngle": 60,
-              "type": "PlatformBehavior::PlatformerObjectBehavior",
               "useLegacyTrajectory": false,
               "useRepeatedJump": false,
               "xGrabTolerance": 10,
@@ -498,10 +498,10 @@
           "effects": [],
           "behaviors": [
             {
-              "canBeGrabbed": true,
               "name": "Platform",
-              "platformType": "NormalPlatform",
               "type": "PlatformBehavior::PlatformBehavior",
+              "canBeGrabbed": true,
+              "platformType": "NormalPlatform",
               "yGrabOffset": 0
             }
           ],
@@ -512,6 +512,17 @@
             "tileSize": 8,
             "tilesWithHitBox": ""
           }
+        },
+        {
+          "assetStoreId": "",
+          "height": 32,
+          "name": "NewTiledSprite",
+          "texture": "",
+          "type": "TiledSpriteObject::TiledSprite",
+          "width": 32,
+          "variables": [],
+          "effects": [],
+          "behaviors": []
         }
       ],
       "objectsFolderStructure": {
@@ -522,6 +533,9 @@
           },
           {
             "objectName": "Background"
+          },
+          {
+            "objectName": "NewTiledSprite"
           },
           {
             "objectName": "Backgroud_Borders"
